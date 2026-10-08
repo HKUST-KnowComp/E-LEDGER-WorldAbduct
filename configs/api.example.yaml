@@ -1,0 +1,9 @@
+# Copy to configs/api.yaml (git-ignored).
+# CLI flags --model / --base-url / --api-key override this file.
+# Without this file, LLM_MODEL / LLM_BASE_URL / LLM_API_KEY are read from the environment.
+#
+# Any OpenAI-compatible chat endpoint works. The model name is sent unchanged.
+model: "your-model-name"
+base_url: "https://your-endpoint.example/v1"
+api_key: "your-api-key"
+# temperature: 0.0    # omit to use the benchmark default

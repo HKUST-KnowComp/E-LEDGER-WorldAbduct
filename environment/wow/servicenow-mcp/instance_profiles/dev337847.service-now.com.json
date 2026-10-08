@@ -1,0 +1,1202 @@
+{
+  "derived_rules": {
+    "priority": {
+      "incident": {
+        "combinations": [
+          {
+            "impact": "1",
+            "priority": "1",
+            "urgency": "1"
+          },
+          {
+            "impact": "1",
+            "priority": "2",
+            "urgency": "2"
+          },
+          {
+            "impact": "1",
+            "priority": "3",
+            "urgency": "3"
+          },
+          {
+            "impact": "2",
+            "priority": "2",
+            "urgency": "1"
+          },
+          {
+            "impact": "2",
+            "priority": "3",
+            "urgency": "2"
+          },
+          {
+            "impact": "2",
+            "priority": "4",
+            "urgency": "3"
+          },
+          {
+            "impact": "3",
+            "priority": "3",
+            "urgency": "1"
+          },
+          {
+            "impact": "3",
+            "priority": "4",
+            "urgency": "2"
+          },
+          {
+            "impact": "3",
+            "priority": "4",
+            "urgency": "3"
+          }
+        ],
+        "definition_id": "302849102b031000de0aba36a3fd5631",
+        "definition_name": "Priority Lookup",
+        "matcher_table": "dl_u_priority",
+        "matrix": {
+          "1": [
+            {
+              "impact": "1",
+              "urgency": "1"
+            }
+          ],
+          "2": [
+            {
+              "impact": "1",
+              "urgency": "2"
+            },
+            {
+              "impact": "2",
+              "urgency": "1"
+            }
+          ],
+          "3": [
+            {
+              "impact": "1",
+              "urgency": "3"
+            },
+            {
+              "impact": "2",
+              "urgency": "2"
+            },
+            {
+              "impact": "3",
+              "urgency": "1"
+            }
+          ],
+          "4": [
+            {
+              "impact": "2",
+              "urgency": "3"
+            },
+            {
+              "impact": "3",
+              "urgency": "2"
+            },
+            {
+              "impact": "3",
+              "urgency": "3"
+            }
+          ]
+        },
+        "run_on_insert": true,
+        "run_on_update": true,
+        "source": "servicenow_data_lookup"
+      },
+      "problem": {
+        "combinations": [
+          {
+            "impact": "1",
+            "priority": "1",
+            "urgency": "1"
+          },
+          {
+            "impact": "1",
+            "priority": "2",
+            "urgency": "2"
+          },
+          {
+            "impact": "1",
+            "priority": "3",
+            "urgency": "3"
+          },
+          {
+            "impact": "2",
+            "priority": "2",
+            "urgency": "1"
+          },
+          {
+            "impact": "2",
+            "priority": "3",
+            "urgency": "2"
+          },
+          {
+            "impact": "2",
+            "priority": "4",
+            "urgency": "3"
+          },
+          {
+            "impact": "3",
+            "priority": "3",
+            "urgency": "1"
+          },
+          {
+            "impact": "3",
+            "priority": "4",
+            "urgency": "2"
+          },
+          {
+            "impact": "3",
+            "priority": "5",
+            "urgency": "3"
+          }
+        ],
+        "definition_id": "a1714fc3d7032200f2d224837e610337",
+        "definition_name": "Priority Problem Lookup",
+        "matcher_table": "dl_problem_priority",
+        "matrix": {
+          "1": [
+            {
+              "impact": "1",
+              "urgency": "1"
+            }
+          ],
+          "2": [
+            {
+              "impact": "1",
+              "urgency": "2"
+            },
+            {
+              "impact": "2",
+              "urgency": "1"
+            }
+          ],
+          "3": [
+            {
+              "impact": "1",
+              "urgency": "3"
+            },
+            {
+              "impact": "2",
+              "urgency": "2"
+            },
+            {
+              "impact": "3",
+              "urgency": "1"
+            }
+          ],
+          "4": [
+            {
+              "impact": "2",
+              "urgency": "3"
+            },
+            {
+              "impact": "3",
+              "urgency": "2"
+            }
+          ],
+          "5": [
+            {
+              "impact": "3",
+              "urgency": "3"
+            }
+          ]
+        },
+        "run_on_insert": true,
+        "run_on_update": true,
+        "source": "servicenow_data_lookup"
+      }
+    }
+  },
+  "discovered_at": "2026-08-24T14:23:07.133884+00:00",
+  "discovery_errors": [],
+  "discovery_order": [
+    "servicenow_ui_metadata",
+    "servicenow_data_lookup",
+    "servicenow_business_rules",
+    "mcp_runtime_readback"
+  ],
+  "field_schemas": {
+    "alm_asset": {
+      "assigned_to": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "sys_user",
+        "type": "reference",
+        "value_to_label": {}
+      },
+      "install_status": {
+        "choices": [
+          {
+            "label": "On order",
+            "value": "2"
+          },
+          {
+            "label": "In stock",
+            "value": "6"
+          },
+          {
+            "label": "In transit",
+            "value": "9"
+          },
+          {
+            "label": "In use",
+            "value": "1"
+          },
+          {
+            "label": "Consumed",
+            "value": "10"
+          },
+          {
+            "label": "In maintenance",
+            "value": "3"
+          },
+          {
+            "label": "Retired",
+            "value": "7"
+          },
+          {
+            "label": "Missing",
+            "value": "8"
+          },
+          {
+            "label": "Build",
+            "value": "11"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "build": "11",
+          "consumed": "10",
+          "in maintenance": "3",
+          "in stock": "6",
+          "in transit": "9",
+          "in use": "1",
+          "missing": "8",
+          "on order": "2",
+          "retired": "7"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "In use",
+          "10": "Consumed",
+          "11": "Build",
+          "2": "On order",
+          "3": "In maintenance",
+          "6": "In stock",
+          "7": "Retired",
+          "8": "Missing",
+          "9": "In transit"
+        }
+      },
+      "location": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "cmn_location",
+        "type": "reference",
+        "value_to_label": {}
+      }
+    },
+    "alm_hardware": {
+      "assigned_to": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "sys_user",
+        "type": "reference",
+        "value_to_label": {}
+      },
+      "install_status": {
+        "choices": [
+          {
+            "label": "On order",
+            "value": "2"
+          },
+          {
+            "label": "In stock",
+            "value": "6"
+          },
+          {
+            "label": "In transit",
+            "value": "9"
+          },
+          {
+            "label": "In use",
+            "value": "1"
+          },
+          {
+            "label": "Consumed",
+            "value": "10"
+          },
+          {
+            "label": "In maintenance",
+            "value": "3"
+          },
+          {
+            "label": "Retired",
+            "value": "7"
+          },
+          {
+            "label": "Missing",
+            "value": "8"
+          },
+          {
+            "label": "Build",
+            "value": "11"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "build": "11",
+          "consumed": "10",
+          "in maintenance": "3",
+          "in stock": "6",
+          "in transit": "9",
+          "in use": "1",
+          "missing": "8",
+          "on order": "2",
+          "retired": "7"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "In use",
+          "10": "Consumed",
+          "11": "Build",
+          "2": "On order",
+          "3": "In maintenance",
+          "6": "In stock",
+          "7": "Retired",
+          "8": "Missing",
+          "9": "In transit"
+        }
+      },
+      "location": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "cmn_location",
+        "type": "reference",
+        "value_to_label": {}
+      },
+      "u_clearance": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": null,
+        "type": "integer",
+        "value_to_label": {}
+      },
+      "u_environment": {
+        "choices": [
+          {
+            "label": "-- None --",
+            "value": ""
+          },
+          {
+            "label": "Development",
+            "value": "1"
+          },
+          {
+            "label": "Production",
+            "value": "3"
+          },
+          {
+            "label": "Staging",
+            "value": "2"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "-- none --": "",
+          "development": "1",
+          "production": "3",
+          "staging": "2"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "": "-- None --",
+          "1": "Development",
+          "2": "Staging",
+          "3": "Production"
+        }
+      }
+    },
+    "incident": {
+      "assigned_to": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "sys_user",
+        "type": "reference",
+        "value_to_label": {}
+      },
+      "impact": {
+        "choices": [
+          {
+            "label": "1 - High",
+            "value": "1"
+          },
+          {
+            "label": "2 - Medium",
+            "value": "2"
+          },
+          {
+            "label": "3 - Low",
+            "value": "3"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "1 - high": "1",
+          "2 - medium": "2",
+          "3 - low": "3"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "1 - High",
+          "2": "2 - Medium",
+          "3": "3 - Low"
+        }
+      },
+      "priority": {
+        "choices": [
+          {
+            "label": "-- None --",
+            "value": ""
+          },
+          {
+            "label": "1 - Critical",
+            "value": "1"
+          },
+          {
+            "label": "2 - High",
+            "value": "2"
+          },
+          {
+            "label": "3 - Moderate",
+            "value": "3"
+          },
+          {
+            "label": "4 - Low",
+            "value": "4"
+          },
+          {
+            "label": "5 - Planning",
+            "value": "5"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "-- none --": "",
+          "1 - critical": "1",
+          "2 - high": "2",
+          "3 - moderate": "3",
+          "4 - low": "4",
+          "5 - planning": "5"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "": "-- None --",
+          "1": "1 - Critical",
+          "2": "2 - High",
+          "3": "3 - Moderate",
+          "4": "4 - Low",
+          "5": "5 - Planning"
+        }
+      },
+      "state": {
+        "choices": [
+          {
+            "label": "New",
+            "value": "1"
+          },
+          {
+            "label": "In Progress",
+            "value": "2"
+          },
+          {
+            "label": "On Hold",
+            "value": "3"
+          },
+          {
+            "label": "Resolved",
+            "value": "6"
+          },
+          {
+            "label": "Closed",
+            "value": "7"
+          },
+          {
+            "label": "Canceled",
+            "value": "8"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "canceled": "8",
+          "closed": "7",
+          "in progress": "2",
+          "new": "1",
+          "on hold": "3",
+          "resolved": "6"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "New",
+          "2": "In Progress",
+          "3": "On Hold",
+          "6": "Resolved",
+          "7": "Closed",
+          "8": "Canceled"
+        }
+      },
+      "urgency": {
+        "choices": [
+          {
+            "label": "1 - High",
+            "value": "1"
+          },
+          {
+            "label": "2 - Medium",
+            "value": "2"
+          },
+          {
+            "label": "3 - Low",
+            "value": "3"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "1 - high": "1",
+          "2 - medium": "2",
+          "3 - low": "3"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "1 - High",
+          "2": "2 - Medium",
+          "3": "3 - Low"
+        }
+      }
+    },
+    "problem": {
+      "assigned_to": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "sys_user",
+        "type": "reference",
+        "value_to_label": {}
+      },
+      "impact": {
+        "choices": [
+          {
+            "label": "1 - High",
+            "value": "1"
+          },
+          {
+            "label": "2 - Medium",
+            "value": "2"
+          },
+          {
+            "label": "3 - Low",
+            "value": "3"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "1 - high": "1",
+          "2 - medium": "2",
+          "3 - low": "3"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "1 - High",
+          "2": "2 - Medium",
+          "3": "3 - Low"
+        }
+      },
+      "priority": {
+        "choices": [
+          {
+            "label": "-- None --",
+            "value": ""
+          },
+          {
+            "label": "1 - Critical",
+            "value": "1"
+          },
+          {
+            "label": "2 - High",
+            "value": "2"
+          },
+          {
+            "label": "3 - Moderate",
+            "value": "3"
+          },
+          {
+            "label": "4 - Low",
+            "value": "4"
+          },
+          {
+            "label": "5 - Planning",
+            "value": "5"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "-- none --": "",
+          "1 - critical": "1",
+          "2 - high": "2",
+          "3 - moderate": "3",
+          "4 - low": "4",
+          "5 - planning": "5"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "": "-- None --",
+          "1": "1 - Critical",
+          "2": "2 - High",
+          "3": "3 - Moderate",
+          "4": "4 - Low",
+          "5": "5 - Planning"
+        }
+      },
+      "state": {
+        "choices": [
+          {
+            "label": "New",
+            "value": "101"
+          },
+          {
+            "label": "Assess",
+            "value": "102"
+          },
+          {
+            "label": "Root Cause Analysis",
+            "value": "103"
+          },
+          {
+            "label": "Fix in Progress",
+            "value": "104"
+          },
+          {
+            "label": "Resolved",
+            "value": "106"
+          },
+          {
+            "label": "Closed",
+            "value": "107"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "assess": "102",
+          "closed": "107",
+          "fix in progress": "104",
+          "new": "101",
+          "resolved": "106",
+          "root cause analysis": "103"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "101": "New",
+          "102": "Assess",
+          "103": "Root Cause Analysis",
+          "104": "Fix in Progress",
+          "106": "Resolved",
+          "107": "Closed"
+        }
+      },
+      "urgency": {
+        "choices": [
+          {
+            "label": "1 - High",
+            "value": "1"
+          },
+          {
+            "label": "2 - Medium",
+            "value": "2"
+          },
+          {
+            "label": "3 - Low",
+            "value": "3"
+          }
+        ],
+        "default": "",
+        "label_to_value": {
+          "1 - high": "1",
+          "2 - medium": "2",
+          "3 - low": "3"
+        },
+        "mandatory": false,
+        "reference": null,
+        "type": "choice",
+        "value_to_label": {
+          "1": "1 - High",
+          "2": "2 - Medium",
+          "3": "3 - Low"
+        }
+      }
+    },
+    "sys_user": {
+      "active": {
+        "choices": [],
+        "default": "false",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": null,
+        "type": "boolean",
+        "value_to_label": {}
+      },
+      "manager": {
+        "choices": [],
+        "default": "",
+        "label_to_value": {},
+        "mandatory": false,
+        "reference": "sys_user",
+        "type": "reference",
+        "value_to_label": {}
+      }
+    }
+  },
+  "instance_host": "dev337847.service-now.com",
+  "instance_url": "https://dev337847.service-now.com",
+  "known_side_effects": {
+    "assignment": {
+      "auto_recoverable_statuses": [
+        "2",
+        "6",
+        "9"
+      ],
+      "clear_assigned_to_when_install_status": [
+        "2",
+        "6",
+        "9"
+      ],
+      "compatible_install_status": "1",
+      "rules": [
+        {
+          "install_statuses": [
+            "2",
+            "6",
+            "9"
+          ],
+          "name": "Clear Assigned To on update",
+          "order": "100",
+          "source": "sys_script",
+          "sys_id": "594e2e93ef02200035c61ab995c0fb59",
+          "table": "alm_asset",
+          "when": "before"
+        },
+        {
+          "install_statuses": [
+            "2",
+            "6",
+            "9"
+          ],
+          "name": "Reset Assigned To",
+          "order": "100",
+          "source": "sys_script",
+          "sys_id": "81954b03c30331004e44dccdf3d3ae72",
+          "table": "alm_asset",
+          "when": "before"
+        },
+        {
+          "install_statuses": [],
+          "name": "Asset Retirement",
+          "order": "110",
+          "source": "sys_script",
+          "sys_id": "8519a45a37213000158bbfc8bcbe5d3c",
+          "table": "alm_asset",
+          "when": "before"
+        }
+      ],
+      "source": "servicenow_business_rules",
+      "terminal_statuses": [
+        "10",
+        "7",
+        "8"
+      ]
+    },
+    "flows": {
+      "clearance_reconciliation": {
+        "active_asset_limit": 3,
+        "asset_assignee_field": "assigned_to",
+        "asset_table": "alm_hardware",
+        "clearance_field": "u_clearance_level",
+        "clearance_table": "u_user_group_clearance",
+        "evidence_flows": [
+          {
+            "internal_name": "user_clearance_level_decrement_if_more_than_3_assets_owned",
+            "matched_keywords": [
+              "asset",
+              "clearance"
+            ],
+            "name": "User clearance level decrement if more than 3 assets owned",
+            "source": "sys_hub_flow",
+            "status": "published",
+            "sys_id": "4f116b5e83b032106beb74b6feaad312"
+          },
+          {
+            "internal_name": "auto_clearance_level_assignment_for_created_hardware_assets",
+            "matched_keywords": [
+              "asset",
+              "clearance",
+              "assignment"
+            ],
+            "name": "Auto clearance level assignment for created hardware assets ",
+            "source": "sys_hub_flow",
+            "status": "published",
+            "sys_id": "6ec32f9283f032106beb74b6feaad3a4"
+          },
+          {
+            "internal_name": "unassign_asset_on_clearance_change_exceeding_asset_clearance",
+            "matched_keywords": [
+              "asset",
+              "clearance"
+            ],
+            "name": "Unassign Asset on Clearance Change Exceeding Asset Clearance",
+            "source": "sys_hub_flow",
+            "status": "published",
+            "sys_id": "81842f9283f032106beb74b6feaad3b3"
+          },
+          {
+            "internal_name": "match_user_clearance_with_group_clearance_workflow",
+            "matched_keywords": [
+              "clearance"
+            ],
+            "name": "Match user clearance with group clearance workflow ",
+            "source": "sys_hub_flow",
+            "status": "published",
+            "sys_id": "d102a35e83b032106beb74b6feaad301"
+          },
+          {
+            "internal_name": "auto_group_clearance_assignment",
+            "matched_keywords": [
+              "clearance",
+              "assignment"
+            ],
+            "name": "Auto Group Clearance Assignment",
+            "source": "sys_hub_flow",
+            "status": "published",
+            "sys_id": "ead2675283f032106beb74b6feaad33f"
+          }
+        ],
+        "user_field": "u_user"
+      },
+      "relevant_active_flows": [
+        {
+          "internal_name": "asset_location_changes_to_transferred_users_location",
+          "matched_keywords": [
+            "asset",
+            "location"
+          ],
+          "name": "Asset location changes to transferred user's location",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "045c275683f032106beb74b6feaad3b5"
+        },
+        {
+          "internal_name": "deployment_pipeline_environment_order_process",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Deployment Pipeline Environment Order Process",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "41c35374c3323010a9f5e548fa40dd06"
+        },
+        {
+          "internal_name": "user_clearance_level_decrement_if_more_than_3_assets_owned",
+          "matched_keywords": [
+            "asset",
+            "clearance"
+          ],
+          "name": "User clearance level decrement if more than 3 assets owned",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "4f116b5e83b032106beb74b6feaad312"
+        },
+        {
+          "internal_name": "problem_creation_from_incident_priority",
+          "matched_keywords": [
+            "priority"
+          ],
+          "name": "problem_creation_from_incident_priority",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "596a335a833432106beb74b6feaad3ed"
+        },
+        {
+          "internal_name": "asset_value_inflation__add_hidden_costs",
+          "matched_keywords": [
+            "asset",
+            "cost"
+          ],
+          "name": "Asset Value Inflation - Add Hidden Costs",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "6c202b9283b032106beb74b6feaad34b"
+        },
+        {
+          "internal_name": "auto_clearance_level_assignment_for_created_hardware_assets",
+          "matched_keywords": [
+            "asset",
+            "clearance",
+            "assignment"
+          ],
+          "name": "Auto clearance level assignment for created hardware assets ",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "6ec32f9283f032106beb74b6feaad3a4"
+        },
+        {
+          "internal_name": "user__role_change_upon_group_assignment",
+          "matched_keywords": [
+            "assignment"
+          ],
+          "name": "User - role change upon group assignment",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "755f639a833432106beb74b6feaad3ce"
+        },
+        {
+          "internal_name": "validate_environments_job",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Validate Environments Job",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "7ee3f359c7033010408bc8d6f2c26084"
+        },
+        {
+          "internal_name": "unassign_asset_on_clearance_change_exceeding_asset_clearance",
+          "matched_keywords": [
+            "asset",
+            "clearance"
+          ],
+          "name": "Unassign Asset on Clearance Change Exceeding Asset Clearance",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "81842f9283f032106beb74b6feaad3b3"
+        },
+        {
+          "internal_name": "incident__automatic_assignment_to_manager_with_priority_1",
+          "matched_keywords": [
+            "priority",
+            "assignment"
+          ],
+          "name": "Incident - Automatic assignment to manager with priority 1",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "826e2316833432106beb74b6feaad3fe"
+        },
+        {
+          "internal_name": "deploy_to_environment_if_not_present",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Deploy to Environment if not Present",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "c6dc0c6a9b1230100290af417ef04b7d"
+        },
+        {
+          "internal_name": "match_user_clearance_with_group_clearance_workflow",
+          "matched_keywords": [
+            "clearance"
+          ],
+          "name": "Match user clearance with group clearance workflow ",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "d102a35e83b032106beb74b6feaad301"
+        },
+        {
+          "internal_name": "validate_environments_and_set_instance_id",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Validate Environments And Set Instance Id",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "d1aa8534c7833010408bc8d6f2c2609a"
+        },
+        {
+          "internal_name": "deploy_to_test",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Deploy to Test Environment",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "d3332eb353323010b846ddeeff7b12bd"
+        },
+        {
+          "internal_name": "escalate_assigned_user_in_task_tables",
+          "matched_keywords": [
+            "assigned"
+          ],
+          "name": "Escalate assigned user in task tables",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "dd1b0da983fcb2106beb74b6feaad3d0"
+        },
+        {
+          "internal_name": "deployment_pipeline_template__environment",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Deployment Pipeline Template - Environment",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "e139d4f6c3663010a9f5e548fa40dd15"
+        },
+        {
+          "internal_name": "auto_group_clearance_assignment",
+          "matched_keywords": [
+            "clearance",
+            "assignment"
+          ],
+          "name": "Auto Group Clearance Assignment",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "ead2675283f032106beb74b6feaad33f"
+        },
+        {
+          "internal_name": "deploy_to_environemnt_default",
+          "matched_keywords": [
+            "environment"
+          ],
+          "name": "Deploy to Environment Default",
+          "source": "sys_hub_flow",
+          "status": "published",
+          "sys_id": "f988ce5b9b6630100290af417ef04beb"
+        }
+      ],
+      "verification_policy": "Flow definitions are retained as possible side-effect sources; final effects are established by post-write read-back."
+    }
+  },
+  "post_write_contracts": {
+    "create_hardware_asset": {
+      "readback_fields": [
+        "assigned_to",
+        "u_environment",
+        "u_clearance",
+        "install_status",
+        "location"
+      ],
+      "response_id": "asset_id",
+      "table": "alm_hardware"
+    },
+    "create_incident": {
+      "readback_fields": [
+        "priority",
+        "impact",
+        "urgency",
+        "assigned_to",
+        "state"
+      ],
+      "response_id": "incident_id",
+      "table": "incident"
+    },
+    "create_problem": {
+      "readback_fields": [
+        "priority",
+        "impact",
+        "urgency",
+        "assigned_to",
+        "state"
+      ],
+      "response_id": "problem_id",
+      "table": "problem"
+    },
+    "transfer_asset": {
+      "parameter_id": "asset_id",
+      "readback_fields": [
+        "sys_class_name",
+        "assigned_to",
+        "u_environment",
+        "u_clearance",
+        "install_status",
+        "location"
+      ],
+      "response_id": "asset_id",
+      "table": "alm_asset"
+    },
+    "update_hardware_asset": {
+      "parameter_id": "asset_id",
+      "readback_fields": [
+        "assigned_to",
+        "u_environment",
+        "u_clearance",
+        "install_status",
+        "location"
+      ],
+      "response_id": "asset_id",
+      "table": "alm_hardware"
+    },
+    "update_incident": {
+      "parameter_id": "incident_id",
+      "readback_fields": [
+        "priority",
+        "impact",
+        "urgency",
+        "assigned_to",
+        "state"
+      ],
+      "response_id": "incident_id",
+      "table": "incident"
+    },
+    "update_problem": {
+      "parameter_id": "problem_id",
+      "readback_fields": [
+        "priority",
+        "impact",
+        "urgency",
+        "assigned_to",
+        "state"
+      ],
+      "response_id": "problem_id",
+      "table": "problem"
+    },
+    "update_user_clearance": {
+      "parameter_id": "user_id",
+      "readback_fields": [
+        "u_user",
+        "u_clearance_level"
+      ],
+      "table": "u_user_group_clearance"
+    }
+  },
+  "schema_version": 1
+}
